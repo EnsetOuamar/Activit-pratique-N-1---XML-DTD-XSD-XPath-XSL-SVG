@@ -1,0 +1,23 @@
+1. Représentation Graphique de l'Arbre XML
+
+meteo (l'élément racine)
+    ->mesure (avec l'attribut date)
+         ->ville (avec les attributs nom et temperature)
+         ->ville (avec les attributs nom et temperature)
+         ->...
+    ->mesure (avec l'attribut date)
+         ->ville (avec les attributs nom et temperature)
+         ->...
+         
+         
+          meteo
+            |
+      -----------------
+      |               |
+    mesure          mesure
+  (date="...")    (date="...")
+      |               |
+  -----------     -----------
+  |    |    |     |    |    |
+ville ville ... ville ville ...
+(nom, temp)
